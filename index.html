@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sai Kiran Addula — Full-Stack Developer | I build products that ship</title>
+<meta name="description" content="Sai Kiran Addula — B.Tech CSE (AI & ML), Mohan Babu University, class of 2028. Builds SportsLink, Moog, Sriram Travels. Open to internships and entry-level full-stack roles."/>
+<meta property="og:title" content="Sai Kiran Addula — Full-Stack Developer"/>
+<meta property="og:description" content="I build full-stack products that actually ship."/>
+<meta property="og:type" content="website"/>
+<meta property="og:image" content="/public/portrait.webp"/>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%2308090B'/><text x='50' y='68' font-size='52' text-anchor='middle' fill='%23C6FF55' font-family='Arial' font-weight='bold'>SK</text></svg>"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08090B;--surface:#111318;--elevated:#171A20;--border:#272B32;--text:#F4F5F7;--muted:#9CA3AF;--accent:#C6FF55}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.6}
+a{color:var(--text)}a:hover{color:var(--accent)}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+.mono{font-family:"JetBrains Mono",monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+h1,h2,h3{font-family:"Space Grotesk",Inter,sans-serif;letter-spacing:-.02em;line-height:.95;margin:0}
+h1{font-size:clamp(2.6rem,7vw,5rem)}h2{font-size:clamp(2rem,4vw,3.2rem)}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:var(--accent);color:#000;padding:8px 12px;z-index:100}
+nav{position:sticky;top:0;z-index:50;background:rgba(8,9,11,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
+.nav-in{display:flex;justify-content:space-between;align-items:center;height:64px}
+.nav-in a{ text-decoration:none;font-weight:600}.nav-links{display:flex;gap:24px}.nav-links a{font-size:14px;color:var(--muted)}.nav-links a:hover{color:var(--accent)}
+.progress{height:2px;background:var(--accent);width:0;position:fixed;top:0;left:0;z-index:99}
+section{padding:96px 0}@media(max-width:768px){section{padding:64px 0}}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:48px;align-items:center}@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--border);border-radius:999px;padding:6px 12px;font-size:13px;background:var(--surface)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);animation:pulse 1.6s infinite}@keyframes pulse{0%,100%{opacity:1}50%{opacity:.3}}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid var(--border);transition:transform .2s}
+.btn-primary{background:var(--accent);color:#000;border-color:var(--accent)}.btn-primary:hover{transform:translateY(-2px)}.btn-ghost:hover{border-color:var(--accent)}
+.portrait{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;border-radius:16px;border:1px solid var(--border)}
+.marquee{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:14px 0;margin-top:32px}
+.marquee-track{display:flex;gap:40px;width:max-content;animation:marquee 28s linear infinite;will-change:transform}
+.marquee:hover .marquee-track{animation-play-state:paused}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}.dot{animation:none}}
+.chip{border:1px solid var(--border);border-radius:999px;padding:6px 10px;font-size:13px;background:var(--surface);cursor:pointer}
+.chip.active{border-color:var(--accent);color:var(--accent)}
+.project{border-top:1px solid var(--border);padding:32px 0;display:grid;grid-template-columns:80px 1fr auto;gap:24px;align-items:start;cursor:pointer}
+@media(max-width:768px){.project{grid-template-columns:1fr}}
+.idx{font-family:"Space Grotesk";font-size:56px;line-height:1;color:var(--muted)}
+.badge{display:inline-flex;align-items:center;gap:6px;border-radius:4px;padding:5px 9px;font-size:12px;font-weight:700;color:#fff;white-space:nowrap}
+.badge button{all:unset;cursor:pointer;display:inline-flex;gap:6px;align-items:center}
+.filter-bar{display:flex;gap:12px;align-items:center;margin:16px 0}
+input,textarea{width:100%;padding:12px 14px;background:var(--surface);border:1px solid var(--border);border-radius:10px;color:var(--text);font-family:inherit}
+label{font-size:13px;color:var(--muted);display:block;margin:14px 0 6px}
+footer{border-top:1px solid var(--border);padding:32px 0;color:var(--muted);font-size:14px}
+/* Magic text */
+.magic-word{display:inline-block;will-change:transform;transition:transform .4s cubic-bezier(.16,1,.3,1),color .4s, text-shadow .4s}
+.magic-word.magic-hot{transform:translateY(-5px);color:var(--accent);text-shadow:0 0 18px rgba(198,255,85,.8)}
+.magic-word.magic-near{transform:translateY(-3px);color:#E8FFB0}
+#orb{position:fixed;width:120px;height:120px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle, rgba(198,255,85,.18) 0%, transparent 70%);filter:blur(6px);transform:translate(-50%,-50%);display:none}
+.spark{position:fixed;width:4px;height:4px;background:var(--accent);border-radius:50%;pointer-events:none;z-index:2;animation:sparkOut .6s forwards}
+@keyframes sparkOut{to{opacity:0;transform:translateY(14px) scale(.4)}}
+@media(prefers-reduced-motion:reduce){.magic-word{transition:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#work">Skip to content</a>
+<div class="progress" id="progress"></div>
+<div id="orb"></div>
+<header><nav><div class="wrap nav-in"><a href="#" aria-label="Sai Kiran home">Sai Kiran</a><div class="nav-links"><a href="#work" aria-label="Go to Work section">Work</a><a href="#about" aria-label="Go to About section">About</a><a href="#contact" aria-label="Go to Contact section">Contact</a></div><a href="https://github.com/addulasaikiran-ops" aria-label="GitHub">GitHub ↗</a></div></nav></header>
+<main>
+<section><div class="wrap hero"><div>
+<p class="mono">Sai Kiran Addula — Chittoor, India</p>
+<h1 class="magic" aria-label="I build full-stack products that actually ship.">I build full-stack products that <span style="color:var(--accent)">actually ship.</span></h1>
+<p style="color:var(--muted);font-size:18px;max-width:560px">B.Tech CSE (AI &amp; ML) at Mohan Babu University, class of 2028. I build web apps end-to-end — frontend, APIs, database, deployment.</p>
+<p><span class="pill"><span class="dot"></span> Currently building SportsLink</span></p>
+<p style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn btn-primary" href="https://sportslink.up.railway.app">View SportsLink ↗</a><a class="btn" href="/resume.pdf">Resume ↓</a><a class="btn" href="mailto:addulasrihari@gmail.com">addulasrihari@gmail.com</a></p>
+<p><a href="https://github.com/addulasaikiran-ops">GitHub</a> · <a href="https://www.linkedin.com/in/sai-kiran-addula-36708b378/">LinkedIn</a></p>
+</div><div><img class="portrait" src="/public/portrait.webp" alt="Sai Kiran Addula" width="800" height="836" fetchpriority="high"/><p class="mono" style="margin-top:8px">Sai Kiran — Full-Stack Developer</p></div></div>
+<div class="wrap"><div class="marquee"><div class="marquee-track" id="marqueeTrack"></div></div></div>
+</section>
+
+<section id="work"><div class="wrap"><p class="mono">01 — Work</p><h2 class="magic" aria-label="Work">Work</h2>
+<div class="filter-bar" id="filterBar" style="display:none">Filtering by: <span id="filterName" class="chip active"></span> <button id="clearFilter" class="chip">Clear ✕</button></div>
+<div id="projects"></div>
+<p style="margin-top:24px"><strong>Also built:</strong> Calculator — Browser-based scientific calculator. <a href="https://github.com/addulasaikiran-ops/calculator">Source ↗</a></p>
+</div></section>
+
+<section id="about"><div class="wrap"><p class="mono">02 — About</p><h2 class="magic" aria-label="About">About</h2>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:24px" id="aboutGrid">
+<div><p>B.Tech CSE (AI &amp; ML), Mohan Babu University, Chittoor, Expected 2028, CGPA 8.0/10.<br/>Narayana Junior College, Kurnool, Intermediate.</p><p style="color:var(--muted)">Core interests: Data Structures and Algorithms, Software Engineering, AI/ML.</p></div>
+<div><p class="mono">Building with</p><div id="badgesBuilding" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"></div><p class="mono">Learning</p><div id="badgesLearning" style="display:flex;flex-wrap:wrap;gap:8px;margin:12px 0"></div><p style="color:var(--muted);font-size:13px">Click a badge to filter Work.</p></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap" style="max-width:720px"><p class="mono">03 — Contact</p><h2 class="magic" aria-label="Let's build something that ships.">Let's build something that ships.</h2><p style="color:var(--muted)">Open to internships, entry-level full-stack roles, freelance.</p>
+<p><a href="mailto:addulasrihari@gmail.com">addulasrihari@gmail.com</a> · <button id="copyBtn" class="chip">Copy email</button> <span id="copied" style="display:none;color:var(--accent)">Copied ✓</span> · <a href="https://www.linkedin.com/in/sai-kiran-addula-36708b378/">LinkedIn</a></p>
+<form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY"/>
+<input type="hidden" name="subject" value="New message from portfolio"/>
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1"/>
+<input type="text" name="honeypot" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true"/>
+<label for="name">Name</label><input id="name" name="name" required/>
+<label for="email">Email</label><input id="email" name="email" type="email" required/>
+<label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea>
+<button class="btn btn-primary" type="submit" style="margin-top:16px">Send message</button>
+<p id="formMsg" style="display:none"></p>
+</form>
+<p style="font-size:13px;color:var(--muted)">Replace YOUR_WEB3FORMS_ACCESS_KEY with your key from web3forms.com, then send yourself a test to confirm delivery.</p>
+</div></section>
+</main>
+<footer><div class="wrap">Sai Kiran — Chittoor, Andhra Pradesh, India · <a href="https://github.com/addulasaikiran-ops">GitHub</a> · <a href="https://www.linkedin.com/in/sai-kiran-addula-36708b378/">LinkedIn</a> · <a href="mailto:addulasrihari@gmail.com">Email</a> · © 2026 Sai Kiran</div></footer>
+<script>
+// Data - single source of truth (data/tech.ts concept)
+const TECH = [
+ {name:"Next.js",tier:"building",color:"#000",usedIn:["SportsLink","Sriram Travels","Moog"]},
+ {name:"React",tier:"building",color:"#20232A",usedIn:["SportsLink","Moog"]},
+ {name:"TypeScript",tier:"building",color:"#3178C6",usedIn:["Moog"]},
+ {name:"JavaScript",tier:"building",color:"#F7DF1E",text:"#000",usedIn:["SportsLink"]},
+ {name:"Java",tier:"building",color:"#ED8B00",usedIn:["SportsLink"]},
+ {name:"Spring Boot",tier:"building",color:"#6DB33F",usedIn:["SportsLink"]},
+ {name:"PostgreSQL",tier:"building",color:"#336791",usedIn:["SportsLink","Moog"]},
+ {name:"Supabase",tier:"building",color:"#3ECF8E",text:"#000",usedIn:["SportsLink"]},
+ {name:"Prisma",tier:"building",color:"#2D3748",usedIn:["Moog"]},
+ {name:"HTML",tier:"building",color:"#E34F26",usedIn:["General"]},
+ {name:"CSS",tier:"building",color:"#1572B6",usedIn:["General"]},
+ {name:"Cloudflare",tier:"building",color:"#F48120",usedIn:["Sriram Travels"]},
+ {name:"Git",tier:"building",color:"#F05032",usedIn:["All projects"]},
+ {name:"GitHub",tier:"building",color:"#181717",usedIn:["All projects"]},
+ {name:"Kotlin",tier:"learning",color:"#7F52FF",usedIn:[]},
+ {name:"Jetpack Compose",tier:"learning",color:"#4285F4",usedIn:[]},
+];
+const PROJECTS = [
+ {slug:"sportslink",index:"01",title:"SportsLink",status:"In Progress",outcome:"Sports networking platform with member auth, discovery, and community feed.",stack:["Next.js","React","Supabase","Spring Boot","PostgreSQL"],live:"https://sportslink.up.railway.app",source:"https://github.com/addulasaikiran-ops/SportsLink",bullets:["Implemented member sign-up/login and profile workflows using Supabase auth.","Built frontend workflows for member discovery, networking and community feed.","Developed Spring Boot REST APIs for profiles, posts, follows and conversations (29 documented API operations).","Integrated selected authenticated workflows; further integration in progress."]},
+ {slug:"sriram",index:"02",title:"Sriram Travels",status:"Built",outcome:"Travel website with enquiry flow that creates a WhatsApp message.",stack:["Next.js","Cloudflare"],live:null,source:"https://github.com/addulasaikiran-ops/sriramweb",bullets:["Customer-facing site for local/outstation rides, family/group travel, towing/recovery enquiries.","Enquiry form handles towing vs travel fields and builds a WhatsApp message."]},
+ {slug:"moog",index:"03",title:"Moog 1.0",status:"Built",outcome:"Temporary text-sharing app with expiring links.",stack:["Next.js","TypeScript","Prisma","PostgreSQL"],live:"https://moog-1-0.vercel.app",source:"https://github.com/addulasaikiran-ops/Moog-1.0",bullets:["Creates share links with configurable expiration.","Optional password, view-once, revocation, rate limiting.","Prisma + PostgreSQL, storing token digests instead of raw tokens."]},
+];
+let filterTech = null;
+function renderMarquee(){const t=document.getElementById('marqueeTrack');const items=TECH.map(x=>`<span style="color:var(--muted)">⬢ ${x.name}</span>`).join('');t.innerHTML=items+items;t.setAttribute('aria-hidden','false');}
+function renderBadges(){const b=document.getElementById('badgesBuilding');const l=document.getElementById('badgesLearning');b.innerHTML=TECH.filter(x=>x.tier==='building').map(x=>`<span class="badge" style="background:${x.color};color:${x.text||'#fff'}"><button data-tech="${x.name}" aria-label="Filter by ${x.name}">${x.name}</button></span>`).join('');l.innerHTML=TECH.filter(x=>x.tier==='learning').map(x=>`<span class="badge" style="background:${x.color}"><button data-tech="${x.name}" aria-label="Filter by ${x.name}">${x.name}</button></span>`).join('');}
+function renderProjects(){const el=document.getElementById('projects');let list=PROJECTS;if(filterTech){list=list.filter(p=>p.stack.includes(filterTech));document.getElementById('filterBar').style.display='flex';document.getElementById('filterName').textContent=filterTech;}else{document.getElementById('filterBar').style.display='none';}
+if(list.length===0){el.innerHTML=`<p>No shipped project uses ${filterTech} yet — it's in my general toolkit. <button class="chip" onclick="clearFilter()">Clear</button></p>`;return;}
+el.innerHTML=list.map(p=>`<article class="project" tabindex="0" data-slug="${p.slug}"><div class="idx">${p.index}</div><div><h3>${p.title} <span class="chip">${p.status}</span></h3><p>${p.outcome}</p><div style="display:flex;gap:8px;flex-wrap:wrap">${p.stack.map(s=>`<button class="chip" data-tech="${s}">${s}</button>`).join('')}</div><ul>${p.bullets.map(b=>`<li>${b}</li>`).join('')}</ul></div><div><a href="${p.live||p.source}">${p.live?'Live ↗':'Source ↗'}</a><br/><a href="${p.source}">Source ↗</a></div></article>`).join('');}
+function clearFilter(){filterTech=null;renderProjects();}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-tech]');if(b){filterTech=b.dataset.tech;renderProjects();window.location.hash='#work';}if(e.target.id==='clearFilter')clearFilter();});
+document.getElementById('clearFilter').addEventListener('click',clearFilter);
+// Copy email with navigator.clipboard
+document.getElementById('copyBtn').addEventListener('click',async()=>{try{await navigator.clipboard.writeText('addulasrihari@gmail.com');}catch(_){const ta=document.createElement('textarea');ta.value='addulasrihari@gmail.com';document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove();}document.getElementById('copied').style.display='inline';setTimeout(()=>document.getElementById('copied').style.display='none',2000);});
+// Form
+document.getElementById('contactForm').addEventListener('submit',async(e)=>{e.preventDefault();const msg=document.getElementById('formMsg');msg.style.display='block';msg.textContent='Sending…';const fd=new FormData(e.target);try{const r=await fetch(e.target.action,{method:'POST',body:fd});if(r.ok){msg.textContent='Message sent — I will reply from addulasrihari@gmail.com';msg.style.color='var(--accent)';e.target.reset();}else{msg.textContent='Something went wrong — email me directly at addulasrihari@gmail.com';}}catch(_){msg.textContent='Something went wrong — email me directly at addulasrihari@gmail.com';}});
+// Progress + magic
+window.addEventListener('scroll',()=>{const h=document.documentElement;const p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;document.getElementById('progress').style.width=p+'%';},{passive:true});
+const reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const coarse=window.matchMedia('(pointer: coarse)').matches;
+if(!reduce && !coarse){
+  document.querySelectorAll('.magic').forEach(el=>{const txt=el.getAttribute('aria-label')||el.textContent;const words=txt.split(' ');el.innerHTML=words.map(w=>`<span class="magic-word" aria-hidden="true">${w}</span>`).join(' ');});
+  const orb=document.getElementById('orb');orb.style.display='block';let mx=0,my=0,ox=0,oy=0;
+  function raf(){ox+=(mx-ox)*.12;oy+=(my-oy)*.12;orb.style.left=ox+'px';orb.style.top=oy+'px';requestAnimationFrame(raf);}raf();
+  document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;if(Math.random()<.3){const s=document.createElement('div');s.className='spark';s.style.left=e.clientX+'px';s.style.top=e.clientY+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),600);}
+  const hot=document.elementFromPoint(e.clientX,e.clientY);document.querySelectorAll('.magic-word').forEach(w=>w.classList.remove('magic-hot','magic-near'));if(hot && hot.classList.contains('magic-word')){hot.classList.add('magic-hot');let p=hot.previousElementSibling,n=hot.nextElementSibling;if(p)p.classList.add('magic-near');if(n)n.classList.add('magic-near');}});
+}
+renderMarquee();renderBadges();renderProjects();
+</script>
+</body>
+</html>
