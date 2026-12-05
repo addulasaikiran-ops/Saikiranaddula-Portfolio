@@ -5,14 +5,20 @@ A lightweight, responsive static portfolio for Sai Kiran Addula. It uses plain H
 ## Repository layout
 
 ```
-.
-├── index.html       # Portfolio page and project data
-├── portrait.webp    # Hero portrait and social preview image (800 × 836)
-├── resume.pdf       # One-page internship resume
-├── vercel.json      # Static Vercel routing configuration
-├── .gitignore
-└── README.md
+sai-kiran-portfolio/
+├── index.html              # Portfolio page and project data
+├── public/
+│   ├── resume.pdf          # Public resume copy
+│   └── portrait.webp       # Public portrait copy
+├── assets/
+│   └── portrait.webp       # Portrait asset copy
+├── resume.pdf              # Root resume path used by the current page
+├── vercel.json             # Static Vercel routing configuration
+├── README.md
+└── .gitignore
 ```
+
+The portrait and resume are intentionally kept at the repository root as well as in the requested folders, so existing page URLs such as `/portrait.webp` and `/resume.pdf` continue to work without changing the current page.
 
 ## Run locally
 
@@ -22,8 +28,6 @@ Open `index.html` in a browser, or serve the repository root with any static fil
 
 - **Vercel:** Import this repository and select **Other** as the framework preset. Keep the project root at the repository root; there is no build command or output directory.
 - **GitHub Pages:** Enable Pages from the `main` branch and `/(root)`.
-
-The portrait and resume are stored at the repository root so their public URLs are `/portrait.webp` and `/resume.pdf`.
 
 ## Contact form
 
